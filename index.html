@@ -194,13 +194,13 @@ body[data-tab="contact"] .subnav{display:none}
 }
 .cover{
   position:relative;
-  height:clamp(210px,27vw,300px);
+  height:clamp(210px,54vw,600px);
   overflow:hidden;
   background:#0c1320;
 }
 .cover img{
   width:100%;height:100%;
-  object-fit:cover;object-position:50% 18%;
+  object-fit:cover;object-position:50% 50%;
   display:block;
   filter:saturate(.92) contrast(1.06);
   transform:scale(1.02);
@@ -342,6 +342,8 @@ h1{
   .profile-top{margin-top:-58px;gap:14px}
   .av-ring{width:112px;height:112px}
   .cover-cap{display:none}
+  .cover{height:calc(56vw - 22px)}
+  .cover-tag{display:none}
   .actions{width:100%}
   .btn{height:38px;padding:0 13px;font-size:13px}
   .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -823,7 +825,7 @@ footer{
   <section class="hero-wrap">
     <div class="profile-card">
       <div class="cover">
-        <img src="projects/dungquat-x37/1.jpeg" alt="X37 X-ray system commissioning at Dung Quat Brewery">
+        <img src="cover-mt.jpg?v=3" alt="Mettler Toledo Academy">
         <div class="cover-tag" data-i="cover_badge"></div>
         <div class="cover-cap" data-i="cover_cap"></div>
       </div>
@@ -1039,7 +1041,7 @@ const T = {
     n_home:"Home", apps_title:"Ứng dụng", apps_all:"Mở trang tất cả app →", n_about:"Giới thiệu", n_projects:"Dự án & Hoạt động", n_exp:"Kinh nghiệm",
     n_skills:"Kỹ năng", n_certs:"Chứng chỉ", n_langs:"Ngôn ngữ", n_quick:"Liên hệ nhanh", n_contact:"Liên hệ",
     ey_about:"Tóm tắt hồ sơ", ey_feed:"Hoạt động nổi bật", ey_exp:"Hành trình nghề nghiệp", ey_contact:"Kết nối trực tiếp",
-    cover_badge:"PI / T&L FIELD SERVICE", cover_cap:"Nghiệm thu máy X-ray X37 · Bia Dung Quất",
+    cover_badge:"PI / T&L FIELD SERVICE", cover_cap:"MT Academy · Mettler Toledo Việt Nam",
     loc:"Việt Nam", scope:"Product Inspection (MD · CW · X-ray) & Track & Trace (T&L)",
     cta_email:"Gửi email", cta_copy:"Sao chép email", cta_cv:"CV của tôi",
     v_all:"Xem tất cả →", v_more:"Xem chi tiết →",
@@ -1107,7 +1109,7 @@ const T = {
     n_home:"Home", apps_title:"Apps", apps_all:"Open all apps →", n_about:"About", n_projects:"Projects & Life", n_exp:"Experience",
     n_skills:"Skills", n_certs:"Certifications", n_langs:"Languages", n_quick:"Quick Contact", n_contact:"Contact",
     ey_about:"Executive Summary", ey_feed:"Featured Activity", ey_exp:"Career Timeline", ey_contact:"Let's Connect",
-    cover_badge:"PI / T&L FIELD SERVICE", cover_cap:"X37 X-ray commissioning · Dung Quat Brewery",
+    cover_badge:"PI / T&L FIELD SERVICE", cover_cap:"MT Academy · Mettler Toledo Vietnam",
     loc:"Vietnam", scope:"Product Inspection (MD · CW · X-ray) & Track & Trace (T&L)",
     cta_email:"Email me", cta_copy:"Copy email", cta_cv:"My CV",
     v_all:"View all →", v_more:"View details →",
