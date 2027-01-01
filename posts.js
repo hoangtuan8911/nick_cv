@@ -1,4 +1,4 @@
-// Danh sách bài Dự án & Hoạt động — dùng chung cho trang CV (cv.laihoangtuan.com) và ô "Mới nhất" ở trang chủ (laihoangtuan.com).
+// Danh sách bài Dự án & Hoạt động — dùng chung cho trang CV (me.laihoangtuan.com) và ô "Mới nhất" ở trang chủ (laihoangtuan.com).
 // Bài MỚI NHẤT đặt ĐẦU danh sách.
 window.CV_POSTS = [
   {
