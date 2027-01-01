@@ -116,5 +116,29 @@ window.CV_POSTS = [
         "A fun and meaningful trip that carried on our One Team spirit. On site, in the meeting room or on the grass, when we all push together, any ball will roll."
       ]
     }
+  },
+  {
+    id:"foodsafety-2026", cat:"team", d:"life/foodsafety-2026", layout:"grid",
+    m:["1.jpeg","2.jpeg","3.jpeg","4.jpeg","5.jpeg"],
+    vi:{
+      when:"14/05/2026",
+      t:"Chia sẻ về Food Safety cùng khách hàng",
+      p:[
+        "Ngày 14/05/2026, tôi hoàn thành buổi chia sẻ về an toàn thực phẩm (Food Safety) cho khách hàng là các doanh nghiệp lớn trong ngành thực phẩm, sữa và ngành hạt của Việt Nam. Đây không phải buổi seminar giới thiệu sản phẩm hay dịch vụ, mà đơn giản là dịp công ty và doanh nghiệp gặp nhau, chia sẻ để hiểu thêm về quy định và công nghệ.",
+        "Chúng tôi đi qua các tiêu chuẩn HACCP, FSSC, trọng tâm là BRCGS, một tiêu chuẩn khó và chặt chẽ cho ngành thực phẩm trong kiểm soát điểm tới hạn CCP. Sau đó là phần trao đổi về nguyên lý hoạt động của máy dò kim loại và máy X-ray, và làm sao để sử dụng máy chính xác, hiệu quả.",
+        "Khách đặt khá nhiều câu hỏi và tương tác rất sôi nổi. Cuối buổi, mọi người được trực tiếp thao tác trên máy để hiểu rõ hơn về các thiết bị Product Inspection.",
+        "Khách hàng hôm ấy là các cấp lãnh đạo của công ty. Có rất nhiều người tôi chỉ trao đổi công việc, hỗ trợ sự cố qua điện thoại suốt bao năm, đến hôm nay mới có dịp gặp mặt. Được nghe khách khen và cảm ơn về nội dung buổi chia sẻ cũng như quá trình hỗ trợ, tư vấn trước đây, với tôi đó là một kỷ niệm thật đẹp."
+      ]
+    },
+    en:{
+      when:"14 May 2026",
+      t:"Sharing on Food Safety with our customers",
+      p:[
+        "On 14 May 2026, I led a Food Safety sharing session for customers from major Vietnamese companies in food, dairy and nuts. It was not a seminar to promote products or services. It was simply a chance for our company and these businesses to meet and learn more about regulations and technology together.",
+        "We went through standards such as HACCP and FSSC, with the focus on BRCGS, a demanding and strict food standard for controlling critical control points (CCP). We then discussed how metal detectors and X-ray systems work, and how to use them accurately and effectively.",
+        "The customers asked a lot of questions and the discussion was very lively. At the end, everyone got hands-on time with the machines to better understand Product Inspection equipment.",
+        "Our guests that day were company leaders. Many of them I had only worked with and supported over the phone for years, and this was the first time we met in person. Hearing their praise and thanks for the session and for our support and advice over the years made it a truly beautiful memory."
+      ]
+    }
   }
 ];
