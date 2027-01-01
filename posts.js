@@ -140,5 +140,27 @@ window.CV_POSTS = [
         "Our guests that day were company leaders. Many of them I had only worked with and supported over the phone for years, and this was the first time we met in person. Hearing their praise and thanks for the session and for our support and advice over the years made it a truly beautiful memory."
       ]
     }
+  },
+  {
+    id:"camping-2026", cat:"team", d:"life/camping-2026", layout:"grid",
+    m:["1.jpeg","2.jpeg","3.jpeg","4.jpeg","v1.mp4","5.jpeg","6.jpeg","7.jpeg"],
+    vi:{
+      when:"05/2026",
+      t:"Work hard, play hard: cắm trại thường niên của team",
+      p:[
+        "Tháng 5 hằng năm, tôi tổ chức một buổi cắm trại cho riêng team mình. Cả năm anh em chạy khắp các nhà máy, tăng ca, xử lý sự cố, nên đây là dịp để tạm gác công việc lại và ở bên nhau.",
+        "Không có lịch trình gì cầu kỳ: dựng lều giữa núi rừng, ra suối chơi, rồi cùng nhau nướng bắp, khoai, nướng thịt bên bếp than. Người chuẩn bị đồ ăn, người canh bếp, người bày bàn, ai cũng có phần việc của mình.",
+        "Khoảnh khắc cả team cùng nâng ly là lúc tôi thấy rõ nhất tinh thần của đội: làm hết sức và chơi cũng hết mình. Chính những buổi như thế này giúp anh em gắn bó và sát cánh với nhau hơn khi quay lại công việc."
+      ]
+    },
+    en:{
+      when:"May 2026",
+      t:"Work hard, play hard: our annual team camping trip",
+      p:[
+        "Every May, I organise a camping trip just for my team. We spend the year travelling between factories, working overtime and fixing breakdowns, so this is our chance to set work aside and spend time together.",
+        "Nothing fancy: tents pitched among the hills and forest, time by the stream, then grilling corn, sweet potatoes and meat over charcoal. Someone preps the food, someone minds the grill, someone sets the table, and everyone has a part to play.",
+        "The moment we all raised our cups together is when I saw our team spirit most clearly: work hard, play just as hard. Days like this bring us closer, and we go back to work standing shoulder to shoulder."
+      ]
+    }
   }
 ];
