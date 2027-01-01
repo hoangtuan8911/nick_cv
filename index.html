@@ -212,15 +212,6 @@ body[data-tab="contact"] .subnav{display:none}
   background:var(--cover-grad);
   pointer-events:none;
 }
-.cover-tag{
-  position:absolute;top:16px;right:18px;z-index:2;
-  display:inline-flex;align-items:center;gap:7px;
-  padding:6px 12px;border-radius:999px;
-  background:rgba(9,13,20,.62);
-  border:1px solid rgba(255,255,255,.16);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  color:#f59e0b;font:600 12px/1 var(--font-num);letter-spacing:.03em;
-}
 .cover-cap{
   position:absolute;bottom:14px;right:18px;z-index:2;
   color:rgba(241,245,249,.78);font-size:12px;font-weight:500;
@@ -345,7 +336,6 @@ h1{
   .av-ring{width:112px;height:112px}
   .cover-cap{display:none}
   .cover{height:calc(56vw - 22px)}
-  .cover-tag{top:auto;bottom:12px;right:12px}
   .actions{width:100%}
   .btn{height:38px;padding:0 13px;font-size:13px}
   .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -828,7 +818,6 @@ footer{
     <div class="profile-card">
       <div class="cover">
         <img src="cover-mt.jpg?v=3" alt="Mettler Toledo Academy">
-        <div class="cover-tag" data-i="cover_badge"></div>
         <div class="cover-cap" data-i="cover_cap"></div>
       </div>
       <div class="profile-body">
@@ -1043,7 +1032,7 @@ const T = {
     n_home:"Home", apps_title:"Ứng dụng", apps_all:"Mở trang tất cả app →", n_about:"Giới thiệu", n_projects:"Dự án & Hoạt động", n_exp:"Kinh nghiệm",
     n_skills:"Kỹ năng", n_certs:"Chứng chỉ", n_langs:"Ngôn ngữ", n_quick:"Liên hệ nhanh", n_contact:"Liên hệ",
     ey_about:"Tóm tắt hồ sơ", ey_feed:"Hoạt động nổi bật", ey_exp:"Hành trình nghề nghiệp", ey_contact:"Kết nối trực tiếp",
-    cover_badge:"PI / T&L FIELD SERVICE", cover_cap:"MT Academy · Mettler Toledo Việt Nam",
+    cover_cap:"MT Academy · Mettler Toledo Việt Nam",
     loc:"Việt Nam", scope:"Product Inspection (MD · CW · X-ray) & Track & Trace (T&L)",
     cta_email:"Gửi email", cta_copy:"Sao chép email", cta_cv:"CV của tôi",
     v_all:"Xem tất cả →", v_more:"Xem chi tiết →",
@@ -1111,7 +1100,7 @@ const T = {
     n_home:"Home", apps_title:"Apps", apps_all:"Open all apps →", n_about:"About", n_projects:"Projects & Life", n_exp:"Experience",
     n_skills:"Skills", n_certs:"Certifications", n_langs:"Languages", n_quick:"Quick Contact", n_contact:"Contact",
     ey_about:"Executive Summary", ey_feed:"Featured Activity", ey_exp:"Career Timeline", ey_contact:"Let's Connect",
-    cover_badge:"PI / T&L FIELD SERVICE", cover_cap:"MT Academy · Mettler Toledo Vietnam",
+    cover_cap:"MT Academy · Mettler Toledo Vietnam",
     loc:"Vietnam", scope:"Product Inspection (MD · CW · X-ray) & Track & Trace (T&L)",
     cta_email:"Email me", cta_copy:"Copy email", cta_cv:"My CV",
     v_all:"View all →", v_more:"View details →",
