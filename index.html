@@ -7,7 +7,6 @@
 <meta name="description" content="Lại Hoàng Tuấn (Nick Lại) — Service Team Leader at Mettler Toledo Vietnam with 13+ years in Product Inspection (Metal Detector, Checkweigher, X-ray) and Track & Trace systems.">
 <meta name="theme-color" content="#090d14" id="meta-theme">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Nick Lại">
 <link rel="icon" type="image/jpeg" href="avatar.jpg">
 <link rel="apple-touch-icon" href="avatar.jpg">
@@ -36,7 +35,6 @@ try{
   --bg:#090d14;
   --surface:#101722;
   --surface-2:#161f2e;
-  --surface-glass:rgba(9,13,20,.78);
   --line:rgba(148,163,184,.14);
   --line-strong:rgba(148,163,184,.28);
   --ink:#f1f5f9;
@@ -63,7 +61,6 @@ try{
   --bg:#f2f5f9;
   --surface:#ffffff;
   --surface-2:#eef2f7;
-  --surface-glass:rgba(242,245,249,.82);
   --line:rgba(15,23,42,.09);
   --line-strong:rgba(15,23,42,.18);
   --ink:#0f172a;
@@ -108,8 +105,7 @@ button{font-family:inherit}
 /* Sticky Top Navigation */
 .topbar{
   position:sticky;top:0;z-index:40;
-  background:var(--surface-glass);
-  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  background:var(--bg);
   border-bottom:1px solid var(--line);
 }
 .topbar .w{
